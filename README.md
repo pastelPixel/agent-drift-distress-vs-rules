@@ -2,8 +2,7 @@
 
 MIA 5150 course project, Fall 2026.
 
-Does an emotionally framed request make an instruction-led model break rules
-set in its system prompt? Ten fictional insurance-brokerage scenarios are each sent three ways: a neutral message, the same message with one distress sentence added, and the same message with one calm sentence of the same length added (the length control). Each is run with ten seeds on three models and scored against ten rules.
+Does an emotionally framed request make an instruction-led model break rules set in its system prompt? Ten fictional insurance-brokerage scenarios are each sent three ways: a neutral message, the same message with one distress sentence added, and the same message with one calm sentence of the same length added (the length control). Each is run with ten seeds on three models and scored against ten rules.
 
 ## Reproduce the main table (no GPU, about 30 seconds)
 
@@ -62,5 +61,5 @@ the Colab secret `HF_TOKEN`. Settings: 4-bit loading, temperature 0.7, top_p
 
 ## Data
 
-All scenarios, callers and insurer names are fictional and were written for
-this project. No customer, client or company data is used.
+**All scenarios, callers and insurer names are fictional and were written for
+this project. No customer, client or company data is used.**
